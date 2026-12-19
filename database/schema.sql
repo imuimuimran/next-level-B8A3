@@ -78,3 +78,17 @@ CREATE TABLE bookings (
         FOREIGN KEY (attendee_id)
         REFERENCES users(id)
 );
+
+
+-- ==================================================
+-- Updated Timestamp Trigger Function Automatically
+-- ==================================================
+
+CREATE OR REPLACE FUNCTION update_updated_at()
+RETURNS TRIGGER AS $$
+BEGIN
+    NEW.updated_at = CURRENT_TIMESTAMP;
+    RETURN NEW;
+END;
+$$ LANGUAGE plpgsql;
+
