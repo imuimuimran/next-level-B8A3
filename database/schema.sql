@@ -47,3 +47,34 @@ CREATE TABLE events (
         REFERENCES users(id)
 );
 
+
+-- ============================================
+-- Bookings Table
+-- ============================================
+
+CREATE TABLE bookings (
+    id INTEGER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+
+    event_id INTEGER NOT NULL,
+    attendee_id INTEGER NOT NULL,
+
+    tickets_booked INTEGER NOT NULL
+        CHECK (tickets_booked > 0),
+
+    total_price NUMERIC(10, 2) NOT NULL
+        CHECK (total_price >= 0),
+
+    status VARCHAR(20) NOT NULL DEFAULT 'confirmed'
+        CHECK (status IN ('confirmed', 'cancelled')),
+
+    created_at TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP,
+
+    CONSTRAINT fk_bookings_event
+        FOREIGN KEY (event_id)
+        REFERENCES events(id),
+
+    CONSTRAINT fk_bookings_attendee
+        FOREIGN KEY (attendee_id)
+        REFERENCES users(id)
+);
