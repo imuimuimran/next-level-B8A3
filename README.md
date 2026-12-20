@@ -182,13 +182,13 @@ The project includes preparation for these database concepts:
 3. What is the difference between `WHERE` and `HAVING`?
 4. What is the difference between `INNER JOIN` and `LEFT JOIN`?
 
-**Viva Video Link:** [Video link will be added very soon]
+**Viva Video Link:** https://drive.google.com/file/d/1kHJEUnxi2cQ94F5riQVI6nmvKWzGteyg/view?usp=sharing
 
 ## Submission Links
 
-- **GitHub Repository:** [Public GitHub repository link will be added very soon]
-- **ERD:** [Public ERD link will be added very soon]
-- **Viva Video:** [Video link will be added very soon]
+- **GitHub Repository:** https://github.com/imuimuimran/next-level-B8A3
+- **ERD:** https://drive.google.com/file/d/10y1Z4COhz4N0Q_6f9yUrWZiOhsVQXPFI/view?usp=sharing
+- **Viva Video:** https://drive.google.com/file/d/1kHJEUnxi2cQ94F5riQVI6nmvKWzGteyg/view?usp=sharing
 
 ## Conclusion
 
